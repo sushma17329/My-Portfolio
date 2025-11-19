@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B SUSHMA BHARATHI | Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow fixed w-full z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <div class="text-2xl font-bold">B SUSHMA BHARATHI</div>
+      <div class="space-x-6 hidden md:flex">
+        <a href="#about" class="hover:text-blue-500">About</a>
+        <a href="#skills" class="hover:text-blue-500">Skills</a>
+        <a href="#projects" class="hover:text-blue-500">Projects</a>
+        <a href="#contact" class="hover:text-blue-500">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center bg-gradient-to-r from-blue-100 to-blue-300 text-center pt-20">
+    <img src="C:\Users\DELL\Downloads\sushma photo.jpg" alt="Profile" class="rounded-full w-36 h-36 mb-4 border-4 border-blue-600">
+    <h1 class="text-4xl md:text-5xl font-bold mb-2">B SUSHMA BHARATHI</h1>
+    <p class="text-xl md:text-2xl mb-6">Full Stack Developer | Frontend Developer | Software Developer</p>
+    <div class="flex space-x-6 mb-6">
+      <a href="https://github.com/sushma17329" target="_blank" class="text-gray-800 hover:text-gray-600 text-2xl"><i class="fab fa-github"></i></a>
+      <a href="www.linkedin.com/in/b-sushma-bharathi-71b0b3258" target="_blank" class="text-blue-700 hover:text-blue-500 text-2xl"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <a href="https://github.com/sushma17329" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">View My Work</a>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="py-20 container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-6 text-center">About Me</h2>
+    <p class="text-center max-w-2xl mx-auto text-gray-700 leading-relaxed">
+      I am a passionate developer with expertise in Full Stack and Frontend development. I love building web applications that are user-friendly and visually appealing.  
+      I have worked on projects involving databases, AI integrations, and complete software solutions. My goal is to solve real-world problems using technology.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-8">Skills</h2>
+      <h3 class="text-xl font-semibold mb-4">Technical Skills</h3>
+      <div class="flex flex-wrap justify-center gap-4 mb-8">
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">Java</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">HTML</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">CSS</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">JavaScript</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">React.js</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">SQL</span>
+        <span class="bg-blue-200 px-4 py-2 rounded-full font-medium">Performance Testing (Basics)</span>
+      </div>
+
+      <h3 class="text-xl font-semibold mb-4">Soft Skills</h3>
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="bg-green-200 px-4 py-2 rounded-full font-medium">Communication Skills</span>
+        <span class="bg-green-200 px-4 py-2 rounded-full font-medium">Analytical Skills</span>
+        <span class="bg-green-200 px-4 py-2 rounded-full font-medium">Time Management</span>
+        <span class="bg-green-200 px-4 py-2 rounded-full font-medium">Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-12 text-center">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Project 1 -->
+      <div class="project-card bg-white rounded-lg shadow p-6">
+        <h3 class="text-xl font-bold mb-2">Beauty Parlour Management System</h3>
+        <p class="text-gray-700 mb-3">
+          A complete web application to manage beauty parlours. Features include appointment booking, customer tracking, and service management.
+        </p>
+        <a href="https://sushma17329.github.io/beauty_parlour_app/" target="_blank" class="text-blue-600 hover:underline">View on GitHub</a>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card bg-white rounded-lg shadow p-6">
+        <h3 class="text-xl font-bold mb-2">Missing Person Finder using AI</h3>
+        <p class="text-gray-700 mb-3">
+          An AI-powered application to help locate missing persons using image recognition and database matching.
+        </p>
+        <a href=" https://sushma17329.github.io/finding-missing-person-using-AI/" target="_blank" class="text-blue-600 hover:underline">View on GitHub</a>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card bg-white rounded-lg shadow p-6">
+        <h3 class="text-xl font-bold mb-2">Mood-Meal</h3>
+        <p class="text-gray-700 mb-3">
+      MealMood is a single-file HTML, CSS, and JavaScript web app that suggests foods based on your mood, shows recipes, tracks calories, includes login, meal planning, and theme toggle—all done dynamically without any backend.
+
+        </p>
+        <a href=" https://sushma17329.github.io/mood-meal/" target="_blank" class="text-blue-600 hover:underline">View on GitHub</a>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card bg-white rounded-lg shadow p-6">
+        <h3 class="text-xl font-bold mb-2">AI Fitness Coach App</h3>
+        <p class="text-gray-700 mb-3">
+          An AI-powered fitness assistant that generates personalized workout and diet plans, includes voice guidance and AI-generated images for exercises and meals.
+        </p>
+        <a href="https://sushma17329.github.io/AI-Fitness-Coach/" target="_blank" class="text-blue-600 hover:underline">View on GitHub</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <p class="mb-6 text-gray-700">Feel free to reach out for collaborations or job opportunities!</p>
+      <a href="mailto:sushmabesta17@gmail.com" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Email Me</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 text-center text-gray-600 shadow-inner">
+    &copy; 2025 B SUSHMA BHARATHI. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
